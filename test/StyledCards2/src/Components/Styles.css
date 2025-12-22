@@ -1,0 +1,50 @@
+body{
+    background-color:lightyellow;
+    margin: 0;
+
+}
+.tour{
+    text-align: center;
+    color: brown;
+    background-color: lightblue;
+    padding: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    /* top: 0px; */
+    margin-top: 0;
+    position: fixed;
+    
+    z-index: 100;
+    width: 100%;
+}
+.char{
+    text-align: center;
+    display: inline-block;
+    overflow-x: hidden;
+    margin-left: 35px;
+    border: 1px solid red ;
+    /* padding: 10px; */
+    margin-top: 90px;
+    position: relative;
+    padding: 4px;
+    border-radius: 20px;
+}
+.char h1{
+    /* width:"10px"; */
+   
+    font-size: 20px;
+    text-align: center;
+    margin-left: 25px;
+    color: palevioletred;
+    /* background-color: lightgrey;
+    width: 100%;
+    padding: 20px; */
+
+    
+}
+
+.char p{
+    width: 250px;
+    color: gray;
+    font-style: italic;
+}

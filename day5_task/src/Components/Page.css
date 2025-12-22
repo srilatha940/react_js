@@ -1,0 +1,29 @@
+.header{
+    color: lightblue;
+    background-color: green;
+    text-align: center;
+    padding: 3%;
+    font-size: 100%;
+}
+
+.Nav{
+    display: flex;
+    justify-content: center;
+    /* text-align: center; */
+    background-color: lightblue;
+}
+
+.Nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+
+}
+.Nav ul li{
+    margin-left: 20px;
+}
+
+.footer{
+    bottom: 0px;
+    margin-left: 20px;
+}

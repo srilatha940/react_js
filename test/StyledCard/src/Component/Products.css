@@ -1,0 +1,10 @@
+.prod{
+    color: blueviolet;
+    background-color: lightblue;
+    text-align: center;
+    border: 2px solid black;
+    margin-top: 10px;
+    display: inline-block;
+    padding: 20px;
+    margin-left: 20px;
+}

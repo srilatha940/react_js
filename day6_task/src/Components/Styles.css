@@ -1,0 +1,62 @@
+.header{
+    color: palevioletred;
+    background-color: lightblue;
+    text-align: left;
+    padding: 3%;
+    justify-content: space-between;
+    padding: 20px 50px;
+    align-items: center;
+}
+
+
+
+.nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: #555;
+  font-size: 18px;
+  font-weight: 500;
+}
+.nav ul li a:hover {
+  color: palevioletred;
+}
+
+.nav ul li{
+    margin: 20px;
+    /* margin-top: 0px; */
+    margin-bottom: 0px;
+    
+}
+
+.pic{
+    width: 100%;
+    overflow: hidden;
+    
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    background-color: yellowgreen;
+    padding: 3%;
+
+}
+
+.footer p{
+    margin: 20px;
+    
+}
+.footer1{
+    background-color: palevioletred;
+    margin-top: 0%;
+    padding: 3%;
+    text-align: center;
+}
