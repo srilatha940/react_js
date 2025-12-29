@@ -1,11 +1,13 @@
-import Items from "./Components/Items"
+import { State } from "./StateManagement/State"
+
 
 
 function App() {
   
+
   return (
     <>
-    <Items></Items>
+    <State></State>
     </>
   )
 }
